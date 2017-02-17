@@ -7,6 +7,8 @@
 * [Instalar o Virtualenv](http://fernandofreitasalves.com/tutorial-virtualenv-para-iniciantes-windows/)
 * [Instalar o Git](https://git-scm.com/book/pt-br/v1/Primeiros-passos-Instalando-Git)
 * [Instalando o MySQL](http://www.devmedia.com.br/instalando-e-configurando-a-nova-versao-do-mysql/25813)
+* [Instalando o Django](https://tutorial.djangogirls.org/pt/django_installation/)
+* [Instalando o Mysql e Django no Linux](https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04)
 
 2. Criar um modelo de exemplo:
  
