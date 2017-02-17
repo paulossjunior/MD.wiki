@@ -11,8 +11,7 @@
 * [Instalando o Mysql e Django no Linux](https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04)
 
 2. Criar um modelo de exemplo:
+
 * Abra o MySQLWorkbench
 * Crie um novo modelo (File->New Model)
 * Desenho o Modelo abaixo:
-
-3. Criar um modelo de exemplo: 
