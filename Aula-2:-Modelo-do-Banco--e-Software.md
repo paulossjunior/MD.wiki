@@ -1,6 +1,4 @@
-# Aula 2 - Apresentação do Conteúdo. 
-
-## Exemplo de uso de Modelagem de Dados no desenvolvimento de Sistemas
+# Aula2: Exemplo de uso de Modelagem de Dados no desenvolvimento de Sistemas
 
 1. Criar o ambiente de trabalho:
 
