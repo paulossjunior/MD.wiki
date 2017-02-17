@@ -15,3 +15,4 @@
 * Abra o MySQLWorkbench
 * Crie um novo modelo (File->New Model)
 * Desenho o Modelo abaixo:
+![Modelo de Exemplo](https://github.com/paulossjunior/MD/blob/master/aulas/aula2/modelo/Modelo%20do%20banco.png)
