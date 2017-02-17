@@ -1,5 +1,3 @@
-# Aula 1: Planejamento e Avaliações
-
 O planejamento da disciplinas está no [link](https://docs.google.com/spreadsheets/d/1W3Y5q_dxwYbi2ZT-_zFaJqHdzh3fKa-OB7Dt5oLfuvY/pubhtml).
 
 A disciplinas será composta dos seguintes tipos de avaliações:
@@ -9,7 +7,7 @@ A disciplinas será composta dos seguintes tipos de avaliações:
 
 Todos os alunos devem seguir as regras de conduta presente em [Regras do Jogo](https://docs.google.com/document/d/1Onoj5zECN2pwsv4z7gDwBqEoeua7E-CV3IIdeWfrDzY/pub)
 
-# Um Exemplo de uso de Modelagem de Dados no desenvolvimento de Sistemas
+## Um Exemplo de uso de Modelagem de Dados no desenvolvimento de Sistemas
 
 **1. Criar o ambiente de trabalho:**
 
