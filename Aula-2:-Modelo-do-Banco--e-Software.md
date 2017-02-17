@@ -1,6 +1,6 @@
 # Aula2: Exemplo de uso de Modelagem de Dados no desenvolvimento de Sistemas
 
-1. Criar o ambiente de trabalho:
+**1. Criar o ambiente de trabalho:**
 
 * [Instalar o Python](https://tutorial.djangogirls.org/pt/python_installation/)
 * [Instalar um Editor de Texto](https://tutorial.djangogirls.org/pt/code_editor/)
@@ -10,9 +10,11 @@
 * [Instalando o Django](https://tutorial.djangogirls.org/pt/django_installation/)
 * [Instalando o Mysql e Django no Linux](https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04)
 
-2. Criar um modelo de exemplo:
+**2. Criar um modelo de exemplo:**
 
 * Abra o MySQLWorkbench
 * Crie um novo modelo (File->New Model)
 * Desenho o Modelo abaixo:
 ![Modelo de Exemplo](https://github.com/paulossjunior/MD/blob/master/aulas/aula2/modelo/Modelo%20do%20banco.png)
+
+**2. Criar um aplicação Django de exemplo:**
